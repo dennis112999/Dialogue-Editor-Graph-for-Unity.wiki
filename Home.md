@@ -24,5 +24,5 @@ DialogueGraph は、Unity 向けの視覚的なノードベース対話エディ
 
 ---
 
-[📦 Installation]() | 
-[🚀 Getting Started]()
+[📦 Installation](https://github.com/dennis112999/Dialogue-Editor-Graph-for-Unity/wiki/%F0%9F%93%A6-Installation) | 
+[🚀 Getting Started](https://github.com/dennis112999/Dialogue-Editor-Graph-for-Unity/wiki/%F0%9F%9A%80-Getting-Started)
